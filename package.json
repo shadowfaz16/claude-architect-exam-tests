@@ -1,0 +1,23 @@
+{
+  "name": "claude-cert-practice",
+  "type": "module",
+  "scripts": {
+    "status": "tsx runner.ts status",
+    "verify": "tsx runner.ts verify",
+    "verify:all": "tsx runner.ts verify all",
+    "verify:01": "tsx runner.ts verify 01",
+    "verify:02": "tsx runner.ts verify 02",
+    "verify:03": "tsx runner.ts verify 03",
+    "verify:04": "tsx runner.ts verify 04",
+    "verify:05": "tsx runner.ts verify 05",
+    "verify:06": "tsx runner.ts verify 06"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.85"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "vitest": "^4.1.2"
+  }
+}
